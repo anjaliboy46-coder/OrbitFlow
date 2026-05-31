@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>OrbitFlow Pro</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- Sidebar -->
+
+<aside class="sidebar">
+
+    <h2>OrbitFlow</h2>
+
+    <ul>
+
+        <li>Dashboard</li>
+        <li>Workspace</li>
+        <li>Projects</li>
+        <li>Planner</li>
+        <li>Contact</li>
+
+    </ul>
+
+</aside>
+
+<!-- Main -->
+
+<main class="main">
+
+    <!-- Hero -->
+
+    <section class="hero">
+
+        <h1>Build Smarter. Learn Faster.</h1>
+
+        <p>
+            Modern Student Productivity Dashboard
+            built using HTML, CSS & JavaScript.
+        </p>
+
+        <button>Explore Dashboard</button>
+
+    </section>
+
+    <!-- Feature Cards -->
+
+    <section class="feature-grid">
+
+        <a href="modern-ui.html" class="feature-card">
+
+            <h2>Modern UI</h2>
+
+            <p>
+                Learn modern design principles,
+                layouts and UI concepts.
+            </p>
+
+        </a>
+
+        <a href="responsive-design.html" class="feature-card">
+
+            <h2>Responsive Design</h2>
+
+            <p>
+                Learn Flexbox, Grid and
+                Media Queries.
+            </p>
+
+        </a>
+
+        <a href="smart-productivity.html" class="feature-card">
+
+            <h2>Smart Productivity</h2>
+
+            <p>
+                Improve productivity with
+                smart planning methods.
+            </p>
+
+        </a>
+
+    </section>
+
+    <!-- Main Grid -->
+
+    <section class="grid-container">
+
+        <!-- Contact Form -->
+
+        <div class="box">
+
+            <h2>Quick Contact</h2>
+
+            <form id="contactForm">
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Full Name">
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Email Address">
+
+                <textarea
+                    id="message"
+                    placeholder="Write your message"></textarea>
+
+                <button type="submit">
+                    Send Message
+                </button>
+
+            </form>
+
+        </div>
+
+        <!-- Planner -->
+
+        <div class="box">
+
+            <h2>Smart Daily Planner</h2>
+
+            <div class="task-area">
+
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="Enter your task">
+
+                <button onclick="addTask()">
+                    Add
+                </button>
+
+            </div>
+
+            <ul id="taskList"></ul>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+            OrbitFlow Pro © 2026
+        </p>
+
+    </footer>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,393 @@
+/* Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Body */
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    display:flex;
+
+    min-height:100vh;
+
+    background:
+    linear-gradient(
+    135deg,
+    #eef2f7,
+    #dce3ec
+    );
+}
+
+/* Sidebar */
+
+.sidebar{
+
+    width:250px;
+
+    background:
+    linear-gradient(
+    180deg,
+    #1e293b,
+    #334155
+    );
+
+    color:white;
+
+    padding:40px 25px;
+}
+
+.sidebar h2{
+
+    font-size:34px;
+
+    margin-bottom:50px;
+
+    letter-spacing:1px;
+}
+
+.sidebar ul{
+
+    list-style:none;
+}
+
+.sidebar li{
+
+    padding:15px 0;
+
+    cursor:pointer;
+
+    color:#cbd5e1;
+
+    transition:0.3s;
+}
+
+.sidebar li:hover{
+
+    color:white;
+
+    transform:translateX(8px);
+}
+
+/* Main */
+
+.main{
+
+    flex:1;
+
+    padding:35px;
+}
+
+/* Hero Section */
+
+.hero{
+
+    background:
+    linear-gradient(
+    135deg,
+    #334155,
+    #475569
+    );
+
+    color:white;
+
+    padding:60px;
+
+    border-radius:24px;
+
+    margin-bottom:35px;
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,0.1);
+}
+
+.hero h1{
+
+    font-size:55px;
+
+    margin-bottom:15px;
+}
+
+.hero p{
+
+    font-size:18px;
+
+    margin-bottom:25px;
+
+    line-height:1.8;
+}
+
+/* Buttons */
+
+button{
+
+    border:none;
+
+    padding:14px 28px;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    background:
+    linear-gradient(
+    135deg,
+    #475569,
+    #64748b
+    );
+
+    color:white;
+
+    transition:0.3s;
+}
+
+button:hover{
+
+    transform:scale(1.05);
+}
+
+/* Feature Grid */
+
+.feature-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+
+    gap:25px;
+
+    margin-bottom:35px;
+}
+
+/* Feature Cards */
+
+.feature-card{
+
+    text-decoration:none;
+
+    background:white;
+
+    color:#1e293b;
+
+    padding:35px;
+
+    border-radius:20px;
+
+    transition:0.4s;
+
+    box-shadow:
+    0 8px 20px rgba(0,0,0,0.08);
+}
+
+.feature-card:hover{
+
+    transform:
+    translateY(-10px);
+
+    background:
+    linear-gradient(
+    135deg,
+    #475569,
+    #64748b
+    );
+
+    color:white;
+}
+
+.feature-card h2{
+
+    margin-bottom:15px;
+}
+
+/* Grid Section */
+
+.grid-container{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(320px,1fr));
+
+    gap:30px;
+}
+
+/* Boxes */
+
+.box{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    box-shadow:
+    0 8px 20px rgba(0,0,0,0.08);
+}
+
+.box h2{
+
+    margin-bottom:20px;
+
+    color:#1e293b;
+}
+
+/* Form */
+
+form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+}
+
+input,
+textarea{
+
+    padding:15px;
+
+    border-radius:12px;
+
+    border:1px solid #cbd5e1;
+
+    outline:none;
+
+    font-size:15px;
+}
+
+textarea{
+
+    resize:none;
+
+    height:120px;
+}
+
+/* Planner */
+
+.task-area{
+
+    display:flex;
+
+    gap:10px;
+
+    margin-bottom:20px;
+}
+
+#taskList{
+
+    list-style:none;
+}
+
+#taskList li{
+
+    background:#e2e8f0;
+
+    padding:15px;
+
+    border-radius:12px;
+
+    margin-bottom:10px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+}
+
+/* Footer */
+
+footer{
+
+    text-align:center;
+
+    margin-top:40px;
+
+    color:#64748b;
+}
+
+/* Learning Pages */
+
+.page{
+
+    max-width:900px;
+
+    margin:50px auto;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:24px;
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,0.08);
+}
+
+.page h1{
+
+    color:#1e293b;
+
+    margin-bottom:20px;
+}
+
+.page h2{
+
+    margin-top:25px;
+
+    margin-bottom:15px;
+}
+
+.page p{
+
+    line-height:1.8;
+
+    color:#475569;
+}
+
+.page ul{
+
+    margin-left:25px;
+
+    line-height:2;
+}
+
+/* Responsive */
+
+@media(max-width:900px){
+
+    body{
+
+        flex-direction:column;
+    }
+
+    .sidebar{
+
+        width:100%;
+
+        text-align:center;
+    }
+
+    .hero{
+
+        padding:35px;
+    }
+
+    .hero h1{
+
+        font-size:38px;
+    }
+
+    .main{
+
+        padding:20px;
+    }
+}
